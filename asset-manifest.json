@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/clinicPageTask/static/css/main.7f4244e1.css",
+    "main.js": "/clinicPageTask/static/js/main.2cdf0ad0.js",
+    "static/js/453.bcb3d139.chunk.js": "/clinicPageTask/static/js/453.bcb3d139.chunk.js",
+    "index.html": "/clinicPageTask/index.html",
+    "main.7f4244e1.css.map": "/clinicPageTask/static/css/main.7f4244e1.css.map",
+    "main.2cdf0ad0.js.map": "/clinicPageTask/static/js/main.2cdf0ad0.js.map",
+    "453.bcb3d139.chunk.js.map": "/clinicPageTask/static/js/453.bcb3d139.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f4244e1.css",
+    "static/js/main.2cdf0ad0.js"
+  ]
+}
